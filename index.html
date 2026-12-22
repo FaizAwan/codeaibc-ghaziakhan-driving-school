@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SafeDrive Driving School — Karachi</title>
+<meta name="description" content="SafeDrive Driving School Karachi demo. Beginner, refresher, female instructor, highway, parking and licence test preparation courses.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#17202b;background:#f4f7fa;line-height:1.55}
+a{color:#0b5cad;text-decoration:none}img{max-width:100%;display:block}
+.top{background:#0b2a4a;color:#fff;padding:8px 5%;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;font-size:14px}
+header{background:#fff;padding:14px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;position:sticky;top:0;z-index:9;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.logo{font-size:26px;font-weight:800;color:#0b2a4a}.logo span{color:#e8a400}
+nav{display:flex;gap:14px;flex-wrap:wrap;font-weight:600;font-size:15px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center;padding:44px 5%;background:linear-gradient(120deg,#0b2a4a,#0b5cad);color:#fff}
+.hero h1{font-size:42px;line-height:1.12;margin:8px 0}.hero img{border-radius:16px;width:100%;height:380px;object-fit:cover}
+.badge{background:#e8a400;color:#17202b;padding:5px 12px;border-radius:20px;font-weight:700;font-size:13px}
+.btn{display:inline-block;background:#e8a400;color:#17202b;border:0;padding:12px 20px;border-radius:9px;font-weight:800;cursor:pointer;font-size:15px}
+.btn.blue{background:#0b5cad;color:#fff}.btn.red{background:#c0392b;color:#fff;padding:7px 12px}.btn.small{padding:8px 14px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:22px 5%}
+.stat,.card{background:#fff;border-radius:14px;padding:18px;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.stat b{font-size:28px;color:#0b5cad;display:block}
+section{padding:34px 5%}h2{font-size:30px;color:#0b2a4a;margin:0 0 6px}.sub{color:#5a6a7a;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card img{width:100%;height:190px;object-fit:cover;border-radius:10px}
+.price{font-size:22px;font-weight:800;color:#0b5cad}.tag{background:#eaf2fa;color:#0b5cad;padding:3px 9px;border-radius:14px;font-size:12px;font-weight:700}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden}
+th,td{padding:11px;border-bottom:1px solid #e3eaf1;text-align:left}th{background:#0b2a4a;color:#fff}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.step{background:#fff;border-left:5px solid #e8a400;border-radius:10px;padding:16px}
+form .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}label{font-weight:700;font-size:14px;display:block;margin-bottom:5px}
+input,select,textarea{width:100%;padding:11px;border:1px solid #c6d3df;border-radius:8px;font-size:15px;margin-bottom:13px;background:#fff}
+details{background:#fff;border-radius:10px;padding:14px 18px;margin-bottom:10px}summary{font-weight:800;cursor:pointer}
+footer{background:#0b2a4a;color:#dbe7f3;padding:30px 5%;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.note{background:#fff7e0;border:1px solid #e8a400;border-radius:10px;padding:14px;margin:18px 5%}
+.hidden{display:none}.msg{background:#e6f6e9;border:1px solid #37a24d;padding:13px;border-radius:10px;margin:12px 0}
+.avatar{height:190px;border-radius:10px;background:#0b5cad;color:#fff;display:flex;align-items:center;justify-content:center;font-size:52px;font-weight:800}
+@media(max-width:850px){.hero,.grid,.steps,footer{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.hero h1{font-size:31px}form .row{grid-template-columns:1fr}table{font-size:13px}}
+</style><script src="pics1.js"></script><script src="pics2.js"></script><script src="pics3.js"></script><script src="pics4.js"></script><script src="pics5.js"></script><script src="pics6.js"></script><script src="pics7.js"></script><script src="pics8.js"></script><script>(function(){function fix(){if(!window.__P)return;document.querySelectorAll('img').forEach(function(el){var s=el.getAttribute('src')||'';var m=s.match(/__PIC(\d+)__/);if(m&&window.__P[m[1]])el.src=window.__P[m[1]];});document.querySelectorAll('[style]').forEach(function(el){var s=el.getAttribute('style')||'';var m=s.match(/__PIC(\d+)__/);if(m&&window.__P[m[1]])el.style.backgroundImage='url('+window.__P[m[1]]+')';});}document.addEventListener('DOMContentLoaded',function(){fix();new MutationObserver(fix).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['src','style']});setInterval(fix,800);});})();</script></head><body>
+<div class="top"><span>📍 Main Shahrah-e-Faisal, Karachi (Sample Address)</span><span>📞 0300-1234567 &nbsp; ✉️ info@safedrive.example</span></div>
+<header><div class="logo">Safe<span>Drive</span> 🚗</div>
+<nav><a href="#courses">Courses</a><a href="#packages">Packages</a><a href="#cars">Cars</a><a href="#instructors">Instructors</a><a href="#schedule">Schedule</a><a href="#licence">Licence Process</a><a href="#gallery">Gallery</a><a href="#book">Book Now</a><a href="#admin">Admin</a></nav></header>
+
+<div class="hero"><div><span class="badge">Karachi's Friendly Driving School — Demo Website</span>
+<h1>Learn Driving Safely, Pass Your Test Confidently</h1>
+<p>Beginner to licence-ready training with patient male &amp; female instructors, dual-control cars, theory classes and home pickup in selected Karachi areas. All prices and details on this page are <b>sample demo data</b>.</p>
+<p><a class="btn" href="#book">Book Admission</a> <a class="btn blue" href="#courses">View Courses</a></p></div>
+<img id="heroImg" alt="Learner car with L plate driving on a Karachi street"></div>
+
+<div class="stats">
+<div class="stat"><b>12+</b>Years Teaching (Sample)</div>
+<div class="stat"><b>8,500+</b>Students Trained (Sample)</div>
+<div class="stat"><b>94%</b>First-Test Pass Rate (Sample)</div>
+<div class="stat"><b>6</b>Expert Instructors</div></div>
+
+<section id="courses"><h2>Driving Courses</h2><p class="sub">Sample PKR fees — final fee confirmed at admission.</p><div class="grid" id="courseGrid"></div></section>
+
+<section id="packages"><h2>Lesson Packages</h2><p class="sub">Choose by lessons and duration. Sample prices in PKR.</p><div class="grid">
+<div class="card"><h3>Starter Package</h3><p class="price">PKR 12,000 <small>(sample)</small></p><ul><li>8 practical lessons</li><li>45 minutes per lesson</li><li>2 theory classes</li><li>Basic controls, turning &amp; road sense</li><li>Duration: about 2 weeks</li></ul><button class="btn small" data-action="pick-course" data-course="Beginner Car Course">Book Starter</button></div>
+<div class="card"><h3>Complete Package ⭐ Most Popular</h3><p class="price">PKR 22,000 <small>(sample)</small></p><ul><li>16 practical lessons</li><li>45 minutes per lesson</li><li>4 theory classes</li><li>City, parking &amp; test-route practice</li><li>Duration: about 4 weeks</li></ul><button class="btn small" data-action="pick-course" data-course="Licence Test Preparation">Book Complete</button></div>
+<div class="card"><h3>Premium Package</h3><p class="price">PKR 34,000 <small>(sample)</small></p><ul><li>24 practical lessons</li><li>60 minutes per lesson</li><li>6 theory classes + mock tests</li><li>Highway, night &amp; parking special</li><li>Duration: about 6 weeks</li></ul><button class="btn small" data-action="pick-course" data-course="Highway Driving Course">Book Premium</button></div>
+</div></section>
+
+<section id="cars"><h2>Cars Available for Training</h2><p class="sub">All training cars are dual-control fitted for student safety (sample fleet).</p><div class="grid" id="carGrid"></div></section>
+
+<section id="instructors"><h2>Our Instructors</h2><p class="sub">Male &amp; female instructors available. Sample names, phone numbers and timings.</p><div class="grid" id="insGrid"></div></section>
+
+<section id="schedule"><h2>Weekly Schedule &amp; Timings</h2><p class="sub">Sample timetable — your exact slot is confirmed after booking.</p>
+<div style="overflow-x:auto"><table><tr><th>Day</th><th>Morning Lessons</th><th>Afternoon Lessons</th><th>Evening Lessons</th><th>Theory Class</th></tr>
+<tr><td>Monday – Thursday</td><td>7:00 – 11:00 AM</td><td>12:00 – 4:00 PM</td><td>5:00 – 9:00 PM</td><td>4:00 – 5:00 PM</td></tr>
+<tr><td>Friday</td><td>7:00 – 11:00 AM</td><td>3:00 – 5:00 PM</td><td>5:00 – 8:00 PM</td><td>—</td></tr>
+<tr><td>Saturday</td><td>8:00 AM – 12:00 PM</td><td>12:00 – 4:00 PM</td><td>5:00 – 9:00 PM</td><td>11:00 AM – 12:00 PM</td></tr>
+<tr><td>Sunday</td><td>9:00 AM – 1:00 PM</td><td>By appointment</td><td>By appointment</td><td>—</td></tr></table></div></section>
+
+<section id="licence"><h2>Driving Licence Process (Sindh)</h2><p class="sub">General sample guidance — always confirm current requirements with the Sindh Driving Licence Authority.</p>
+<div class="steps">
+<div class="step"><h3>1. Learner's Permit</h3><p>Apply with CNIC and required documents, pass the basic signs/theory screening and get your learner's permit.</p></div>
+<div class="step"><h3>2. Practice Period</h3><p>Practise with a licensed driver / instructor and display the L plate during the required learner period.</p></div>
+<div class="step"><h3>3. Theory Test</h3><p>Prepare road signs, traffic rules and safe-driving theory — our theory classes cover the full syllabus.</p></div>
+<div class="step"><h3>4. Practical Test</h3><p>Driving test on the official track/route: control, parking, reversing and road discipline are assessed.</p></div>
+<div class="step"><h3>5. Medical &amp; Documents</h3><p>Complete medical fitness, photo, fee challan and document verification as required.</p></div>
+<div class="step"><h3>6. Licence Issued 🎉</h3><p>Collect your driving licence and drive independently — refresher lessons remain available anytime.</p></div>
+</div></section>
+
+<section><h2>Student Testimonials</h2><p class="sub">Sample reviews for demo purposes.</p><div class="grid">
+<div class="card"><p>⭐⭐⭐⭐⭐</p><p>"I was nervous on day one, but my instructor stayed calm and I passed my test in the first attempt."</p><b>— Salman Y., Gulshan (Sample)</b></div>
+<div class="card"><p>⭐⭐⭐⭐⭐</p><p>"Female instructor option made learning comfortable for me. Parking practice was excellent."</p><b>— Mehwish A., North Nazimabad (Sample)</b></div>
+<div class="card"><p>⭐⭐⭐⭐⭐</p><p>"Refresher course fixed my highway fear in just a few lessons. Highly recommended."</p><b>— Haroon S., DHA (Sample)</b></div>
+</div></section>
+
+<section id="gallery"><h2>Gallery</h2><p class="sub">A look inside SafeDrive lessons.</p><div class="grid" id="galGrid"></div></section>
+
+<section id="book"><h2>Admission / Lesson Booking</h2><p class="sub">Fill the form — you will get a booking reference number instantly.</p>
+<div class="card"><form id="bookForm">
+<div class="row"><div><label>Full Name *</label><input id="bName" required placeholder="e.g. Shahbaz Ahmad"></div>
+<div><label>Mobile Number *</label><input id="bPhone" required placeholder="03xx-xxxxxxx"></div></div>
+<div class="row"><div><label>Select Course *</label><select id="bCourse" required></select></div>
+<div><label>Instructor Preference *</label><select id="bPref"><option>Any Instructor</option><option>Female Instructor</option><option>Male Instructor</option></select></div></div>
+<div class="row"><div><label>Preferred Instructor (optional)</label><select id="bIns"><option value="">No preference</option></select></div>
+<div><label>Pickup Area (Karachi)</label><select id="bArea"><option>No pickup — I will come to school</option><option>Gulshan-e-Iqbal</option><option>North Nazimabad</option><option>DHA</option><option>Clifton</option><option>PECHS</option><option>Gulistan-e-Johar</option><option>Malir</option><option>Korangi</option><option>Other area</option></select></div></div>
+<div class="row"><div><label>Preferred Start Date *</label><input type="date" id="bDate" required></div>
+<div><label>Time Slot *</label><select id="bSlot"><option>7:00 – 8:00 AM</option><option>8:00 – 9:00 AM</option><option>9:00 – 10:00 AM</option><option>10:00 – 11:00 AM</option><option>12:00 – 1:00 PM</option><option>2:00 – 3:00 PM</option><option>4:00 – 5:00 PM</option><option>5:00 – 6:00 PM</option><option>6:00 – 7:00 PM</option><option>7:00 – 8:00 PM</option></select></div></div>
+<label>Notes (optional)</label><textarea id="bNotes" rows="2" placeholder="Anything we should know?"></textarea>
+<button class="btn" type="submit">Submit Booking</button>
+<div id="bookMsg"></div></form></div>
+<h3 style="margin-top:26px">My Bookings</h3><div id="myBookings"></div></section>
+
+<section><h2>Frequently Asked Questions</h2>
+<details><summary>What is the minimum age to join?</summary><p>You should be at least 18 years old with a valid CNIC for a car licence in Pakistan (sample guidance).</p></details>
+<details><summary>Do you have female instructors?</summary><p>Yes — three female instructors are available. Choose "Female Instructor" in the booking form preference.</p></details>
+<details><summary>Do you provide pickup from home?</summary><p>Pickup is available in selected Karachi areas listed in the booking form; charges may apply depending on distance (sample).</p></details>
+<details><summary>Are the cars dual-control?</summary><p>Yes, training cars are fitted with dual controls so the instructor can assist for safety.</p></details>
+<details><summary>How many lessons do I need?</summary><p>Most beginners need 12–20 lessons. Your instructor will assess progress and advise honestly.</p></details>
+<details><summary>Do you help with the licence test?</summary><p>Yes — theory classes, mock tests and test-route practice are included in the Licence Test Preparation course.</p></details>
+<details><summary>Can I reschedule a lesson?</summary><p>Yes, please inform us at least 4 hours before your slot so we can rebook without losing the lesson (sample policy).</p></details>
+</section>
+
+<section id="admin"><h2>Admin Panel</h2><p class="sub">Demo login — Username: <b>admin</b> &nbsp; Password: <b>admin123</b></p>
+<div class="card" id="adminLogin"><form id="loginForm"><div class="row">
+<div><label>Username</label><input id="aUser" required></div>
+<div><label>Password</label><input id="aPass" type="password" required></div></div>
+<button class="btn blue" type="submit">Login as Admin</button><div id="loginMsg"></div></form></div>
+<div id="adminPanel" class="hidden">
+<p><button class="btn red" data-action="logout">Logout</button></p>
+<div class="stats" style="padding:0 0 18px" id="adminStats"></div>
+<h3>All Bookings</h3><div style="overflow-x:auto"><table><thead><tr><th>Ref</th><th>Student</th><th>Course</th><th>Date / Slot</th><th>Preference</th><th>Pickup</th><th>Status</th><th>Action</th></tr></thead><tbody id="adminBookings"></tbody></table></div>
+<h3 style="margin-top:24px">Add Instructor</h3>
+<form id="addInsForm"><div class="row">
+<div><label>Name</label><input id="niName" required></div>
+<div><label>Gender</label><select id="niGender"><option>Male</option><option>Female</option></select></div></div>
+<div class="row"><div><label>Experience (years)</label><input id="niExp" type="number" min="0" value="5" required></div>
+<div><label>Phone</label><input id="niPhone" placeholder="03xx-xxxxxxx" required></div></div>
+<div class="row"><div><label>Timing</label><input id="niTime" placeholder="7 AM – 3 PM" required></div>
+<div><label>Available Days</label><input id="niDays" placeholder="Mon – Sat" required></div></div>
+<button class="btn blue small" type="submit">Add Instructor</button></form>
+<div id="adminInsList"></div>
+<h3 style="margin-top:24px">Add Course</h3>
+<form id="addCourseForm"><div class="row">
+<div><label>Course Name</label><input id="ncName" required></div>
+<div><label>Fee (PKR)</label><input id="ncFee" type="number" min="0" value="10000" required></div></div>
+<div class="row"><div><label>Lessons</label><input id="ncLessons" placeholder="10 lessons" required></div>
+<div><label>Description</label><input id="ncDesc" placeholder="Short description" required></div></div>
+<button class="btn blue small" type="submit">Add Course</button></form>
+<div id="adminCourseList"></div>
+</div></section>
+
+<div class="note"><b>Demo Note:</b> This is a sample demo website. Names, prices, phone numbers, reviews and statistics are sample data. Bookings are saved only in this browser (localStorage) and reset if browser data is cleared. A real website needs a backend/database, real payment system and SMS/WhatsApp confirmation for live admissions.</div>
+
+<footer>
+<div><h3>SafeDrive Driving School</h3><p>Main Shahrah-e-Faisal, Karachi<br>(Sample address)</p><p>📞 0300-1234567<br>✉️ info@safedrive.example</p></div>
+<div><h3>Opening Hours</h3><p>Mon – Sat: 7:00 AM – 9:00 PM<br>Friday break: 12:30 – 2:30 PM<br>Sunday: 9:00 AM – 1:00 PM</p></div>
+<div><h3>Quick Links</h3><p><a href="#courses" style="color:#fff">Courses</a><br><a href="#instructors" style="color:#fff">Instructors</a><br><a href="#book" style="color:#fff">Book Admission</a><br><a href="#admin" style="color:#fff">Admin Login</a></p></div>
+</footer>
+<p style="text-align:center;padding:14px;background:#081d33;color:#b9cbdd;margin:0">© SafeDrive Driving School — Demo Website with Sample Data</p>
+
+<script>
+var PIC={"hero": "__PIC0__", "signs": "__PIC1__", "test": "__PIC2__", "classroom": "__PIC3__", "female": "__PIC4__", "steering": "__PIC5__", "ins1": "__PIC6__", "ins2": "__PIC7__", "ins3": "__PIC8__", "ins4": "__PIC9__", "ins5": "__PIC10__", "ins6": "__PIC11__", "car1": "__PIC12__", "car2": "__PIC13__", "car3": "__PIC14__", "car4": "__PIC15__", "gal1": "__PIC16__", "gal2": "__PIC17__", "gal3": "__PIC18__", "gal4": "__PIC19__", "gal5": "__PIC20__", "gal6": "__PIC21__"};
+var DEF_COURSES=[
+{id:'c1',name:'Beginner Car Course',fee:18000,lessons:'14 lessons × 45 min',pic:'steering',desc:'From zero: controls, clutch/gear, turning, city traffic and road sense for complete beginners.'},
+{id:'c2',name:'Refresher Course',fee:9000,lessons:'6 lessons × 45 min',pic:'signs',desc:'Already licensed but out of practice? Rebuild confidence, signs knowledge and smooth control.'},
+{id:'c3',name:'Female Instructor Course',fee:20000,lessons:'14 lessons × 45 min',pic:'female',desc:'Complete beginner training with our experienced female instructors in a comfortable environment.'},
+{id:'c4',name:'Highway Driving Course',fee:12000,lessons:'5 lessons × 60 min',pic:'gal2',desc:'Lane discipline, overtaking, merging, speed control and long-route confidence.'},
+{id:'c5',name:'Parking Special Course',fee:7000,lessons:'4 lessons × 45 min',pic:'gal1',desc:'Parallel, reverse and bay parking practice with cones until parking feels easy.'},
+{id:'c6',name:'Licence Test Preparation',fee:10000,lessons:'6 lessons + 2 mock tests',pic:'test',desc:'Theory revision, mock practical tests and official test-route practice before your exam.'}];
+var DEF_INS=[
+{id:'i1',name:'Shahbaz Ahmad',gender:'Male',exp:14,phone:'0300-1112233',time:'7 AM – 3 PM',days:'Mon – Sat',pic:'ins1',spec:'Beginner & test preparation'},
+{id:'i2',name:'Saima Bano',gender:'Female',exp:9,phone:'0300-2223344',time:'8 AM – 4 PM',days:'Mon – Sat',pic:'ins2',spec:'Female students & parking'},
+{id:'i3',name:'Kamran Yousaf',gender:'Male',exp:8,phone:'0300-3334455',time:'12 PM – 9 PM',days:'Mon – Sun',pic:'ins3',spec:'Highway & refresher'},
+{id:'i4',name:'Nadia Batool',gender:'Female',exp:6,phone:'0300-4445566',time:'9 AM – 5 PM',days:'Tue – Sun',pic:'ins4',spec:'Beginner female students'},
+{id:'i5',name:'Haji Ghulam Rasool',gender:'Male',exp:22,phone:'0300-5556677',time:'7 AM – 1 PM',days:'Mon – Fri',pic:'ins5',spec:'Senior instructor, theory'},
+{id:'i6',name:'Razia Sultana',gender:'Female',exp:12,phone:'0300-6667788',time:'10 AM – 6 PM',days:'Mon – Sat',pic:'ins6',spec:'Licence test & confidence'}];
+var CARS=[
+{pic:'car1',name:'Suzuki Alto (White)',detail:'Manual • Dual control • Best for beginners',plate:'L plate fitted'},
+{pic:'car2',name:'Toyota Corolla (Silver)',detail:'Automatic • Dual control • Highway & test practice',plate:'L plate fitted'},
+{pic:'car3',name:'Honda City (Red)',detail:'Automatic • Dual control • Comfortable city lessons',plate:'Training car'},
+{pic:'car4',name:'Suzuki Cultus (Blue)',detail:'Manual • Dual control • Parking & refresher',plate:'Training car'}];
+var GALLERY=[
+{pic:'classroom',cap:'Theory classroom — road signs & traffic rules'},
+{pic:'gal3',cap:'Night driving lesson on Karachi streets'},
+{pic:'gal4',cap:'Traffic signals & road signs training'},
+{pic:'gal5',cap:'Reverse parking practice with cones'},
+{pic:'gal6',cap:'Student celebrating licence success with instructor'}];
+function load(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):JSON.parse(JSON.stringify(d));}catch(e){return JSON.parse(JSON.stringify(d));}}
+function save(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
+var courses=load('sd_courses',DEF_COURSES), instructors=load('sd_instructors_v2',DEF_INS), bookings=load('sd_bookings_v2',[]);
+var admin=false;
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function money(n){return 'PKR '+Number(n||0).toLocaleString('en-PK');}
+function el(id){return document.getElementById(id);}
+function render(){
+ el('heroImg').src=PIC.hero;
+ el('courseGrid').innerHTML=courses.map(function(c){
+  var img=c.pic&&PIC[c.pic]?'<img src="'+PIC[c.pic]+'" alt="'+esc(c.name)+'">':'<div class="avatar">🚗</div>';
+  return '<div class="card">'+img+'<h3>'+esc(c.name)+'</h3><p>'+esc(c.desc)+'</p><p><span class="tag">'+esc(c.lessons)+'</span></p><p class="price">'+money(c.fee)+' <small>(sample)</small></p><button class="btn small" data-action="pick-course" data-course="'+esc(c.name)+'">Book This Course</button></div>';}).join('');
+ el('carGrid').innerHTML=CARS.map(function(c){return '<div class="card"><img src="'+PIC[c.pic]+'" alt="'+esc(c.name)+'"><h3>'+esc(c.name)+'</h3><p>'+esc(c.detail)+'</p><p><span class="tag">'+esc(c.plate)+'</span></p></div>';}).join('');
+ el('insGrid').innerHTML=instructors.map(function(i){
+  var img=i.pic&&PIC[i.pic]?'<img src="'+PIC[i.pic]+'" alt="'+esc(i.name)+', '+esc(i.gender)+' driving instructor">':'<div class="avatar">'+esc(i.name.charAt(0))+'</div>';
+  return '<div class="card">'+img+'<h3>'+esc(i.name)+'</h3><p><span class="tag">'+esc(i.gender)+' Instructor</span> <span class="tag">'+i.exp+' years experience</span></p><p>🎯 '+esc(i.spec||'General training')+'<br>📞 '+esc(i.phone)+' (sample)<br>🕐 '+esc(i.time)+'<br>📅 Available: '+esc(i.days)+'</p><button class="btn small" data-action="pick-ins" data-name="'+esc(i.name)+'" data-gender="'+esc(i.gender)+'">Book With '+esc(i.name.split(' ')[0])+'</button></div>';}).join('');
+ el('galGrid').innerHTML=GALLERY.map(function(g){return '<div class="card"><img src="'+PIC[g.pic]+'" alt="'+esc(g.cap)+'"><p><b>'+esc(g.cap)+'</b></p></div>';}).join('');
+ el('bCourse').innerHTML=courses.map(function(c){return '<option>'+esc(c.name)+' — '+money(c.fee)+'</option>';}).join('');
+ el('bIns').innerHTML='<option value="">No preference</option>'+instructors.map(function(i){return '<option>'+esc(i.name)+' ('+esc(i.gender)+')</option>';}).join('');
+ renderBookings(); if(admin)renderAdmin();
+}
+function renderBookings(){
+ el('myBookings').innerHTML=bookings.length?bookings.map(function(b){
+  return '<div class="card" style="margin-bottom:10px"><b>'+esc(b.ref)+'</b> — '+esc(b.course)+'<br>'+esc(b.name)+' • '+esc(b.date)+' • '+esc(b.slot)+'<br>Preference: '+esc(b.pref)+(b.ins?' • '+esc(b.ins):'')+' • Pickup: '+esc(b.area)+'<br>Status: <b>'+esc(b.status)+'</b> '+(b.status!=='Cancelled'?'<button class="btn red" data-action="cancel" data-ref="'+esc(b.ref)+'">Cancel Booking</button>':'')+'</div>';}).join('')
+ :'<p>No bookings yet. Fill the form above to book your first lesson.</p>';
+}
+function renderAdmin(){
+ var pend=bookings.filter(function(b){return b.status==='Pending';}).length;
+ var conf=bookings.filter(function(b){return b.status==='Confirmed';}).length;
+ var canc=bookings.filter(function(b){return b.status==='Cancelled';}).length;
+ el('adminStats').innerHTML='<div class="stat"><b>'+bookings.length+'</b>Total Bookings</div><div class="stat"><b>'+pend+'</b>Pending</div><div class="stat"><b>'+conf+'</b>Confirmed</div><div class="stat"><b>'+canc+'</b>Cancelled</div><div class="stat"><b>'+instructors.length+'</b>Instructors</div><div class="stat"><b>'+courses.length+'</b>Courses</div>';
+ el('adminBookings').innerHTML=bookings.length?bookings.map(function(b){
+  return '<tr><td>'+esc(b.ref)+'</td><td>'+esc(b.name)+'<br>'+esc(b.phone)+'</td><td>'+esc(b.course)+'</td><td>'+esc(b.date)+'<br>'+esc(b.slot)+'</td><td>'+esc(b.pref)+(b.ins?'<br>'+esc(b.ins):'')+'</td><td>'+esc(b.area)+'</td><td><select data-action-change="status" data-ref="'+esc(b.ref)+'">'+['Pending','Confirmed','Completed','Cancelled'].map(function(s){return '<option'+(b.status===s?' selected':'')+'>'+s+'</option>';}).join('')+'</select></td><td><button class="btn red" data-action="del-booking" data-ref="'+esc(b.ref)+'">Delete</button></td></tr>';}).join('')
+ :'<tr><td colspan="8">No bookings yet.</td></tr>';
+ el('adminInsList').innerHTML='<h4>Current Instructors ('+instructors.length+')</h4>'+instructors.map(function(i){return '<p>'+esc(i.name)+' ('+esc(i.gender)+', '+i.exp+' yrs) <button class="btn red" data-action="del-ins" data-id="'+esc(i.id)+'">Delete</button></p>';}).join('');
+ el('adminCourseList').innerHTML='<h4>Current Courses ('+courses.length+')</h4>'+courses.map(function(c){return '<p>'+esc(c.name)+' — '+money(c.fee)+' <button class="btn red" data-action="del-course" data-id="'+esc(c.id)+'">Delete</button></p>';}).join('');
+}
+document.addEventListener('click',function(e){
+ var t=e.target.closest('[data-action]'); if(!t)return; var a=t.getAttribute('data-action');
+ if(a==='pick-course'){var want=t.getAttribute('data-course');for(var i=0;i<el('bCourse').options.length;i++){if(el('bCourse').options[i].text.indexOf(want)===0)el('bCourse').selectedIndex=i;}el('book').scrollIntoView({behavior:'smooth'});}
+ if(a==='pick-ins'){el('bPref').value=t.getAttribute('data-gender')+' Instructor';for(var j=0;j<el('bIns').options.length;j++){if(el('bIns').options[j].text.indexOf(t.getAttribute('data-name'))===0)el('bIns').selectedIndex=j;}el('book').scrollIntoView({behavior:'smooth'});}
+ if(a==='cancel'){bookings=bookings.map(function(b){if(b.ref===t.getAttribute('data-ref'))b.status='Cancelled';return b;});save('sd_bookings_v2',bookings);renderBookings();if(admin)renderAdmin();}
+ if(a==='del-booking'){bookings=bookings.filter(function(b){return b.ref!==t.getAttribute('data-ref');});save('sd_bookings_v2',bookings);renderBookings();renderAdmin();}
+ if(a==='del-ins'){instructors=instructors.filter(function(i){return i.id!==t.getAttribute('data-id');});save('sd_instructors_v2',instructors);render();}
+ if(a==='del-course'){courses=courses.filter(function(c){return c.id!==t.getAttribute('data-id');});save('sd_courses',courses);render();}
+ if(a==='logout'){admin=false;el('adminPanel').classList.add('hidden');el('adminLogin').classList.remove('hidden');}
+});
+document.addEventListener('change',function(e){
+ var t=e.target.closest('[data-action-change]'); if(!t)return;
+ if(t.getAttribute('data-action-change')==='status'){bookings=bookings.map(function(b){if(b.ref===t.getAttribute('data-ref'))b.status=t.value;return b;});save('sd_bookings_v2',bookings);renderBookings();renderAdmin();}
+});
+el('bookForm').addEventListener('submit',function(e){e.preventDefault();
+ var ref='SD-'+Date.now().toString().slice(-6);
+ var b={ref:ref,name:el('bName').value.trim(),phone:el('bPhone').value.trim(),course:el('bCourse').value,pref:el('bPref').value,ins:el('bIns').value,area:el('bArea').value,date:el('bDate').value,slot:el('bSlot').value,notes:el('bNotes').value.trim(),status:'Pending'};
+ bookings.unshift(b);save('sd_bookings_v2',bookings);renderBookings();if(admin)renderAdmin();
+ el('bookMsg').innerHTML='<div class="msg">✅ Booking received! Your reference number is <b>'+ref+'</b>. Course: '+esc(b.course)+' on '+esc(b.date)+' ('+esc(b.slot)+'). We will call '+esc(b.phone)+' to confirm. (Demo — saved in this browser only.)</div>';
+ e.target.reset();});
+el('loginForm').addEventListener('submit',function(e){e.preventDefault();
+ if(el('aUser').value.trim()==='admin'&&el('aPass').value==='admin123'){admin=true;el('adminLogin').classList.add('hidden');el('adminPanel').classList.remove('hidden');el('loginMsg').innerHTML='';renderAdmin();}
+ else el('loginMsg').innerHTML='<div class="msg" style="background:#fde8e8;border-color:#c0392b">❌ Wrong username or password. Demo: admin / admin123</div>';});
+el('addInsForm').addEventListener('submit',function(e){e.preventDefault();
+ instructors.push({id:'i'+Date.now(),name:el('niName').value.trim(),gender:el('niGender').value,exp:Number(el('niExp').value),phone:el('niPhone').value.trim(),time:el('niTime').value.trim(),days:el('niDays').value.trim(),pic:'',spec:'General training'});
+ save('sd_instructors_v2',instructors);e.target.reset();render();});
+el('addCourseForm').addEventListener('submit',function(e){e.preventDefault();
+ courses.push({id:'c'+Date.now(),name:el('ncName').value.trim(),fee:Number(el('ncFee').value),lessons:el('ncLessons').value.trim(),desc:el('ncDesc').value.trim(),pic:''});
+ save('sd_courses',courses);e.target.reset();render();});
+el('bDate').min=new Date().toISOString().slice(0,10);
+render();
+</script></body></html>
